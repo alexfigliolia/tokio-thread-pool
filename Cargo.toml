@@ -1,0 +1,10 @@
+[package]
+name = "tokio-thread-pool"
+version = "1.0.0"
+edition = "2024"
+description = "A small wrapper around the tokio runtime supporting max concurrency"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+tokio = { version = "1.49.0", features = ["rt-multi-thread", "sync"] }
